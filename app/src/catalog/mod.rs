@@ -6,6 +6,7 @@
 //! ported; the rest are `pending` — see the project's CLAUDE.md for the status table.
 
 mod bar_window;
+mod btn_copy;
 mod header;
 mod icons;
 pub mod news;
@@ -20,6 +21,7 @@ mod pnl_splitter;
 mod pnl_toggle;
 
 pub use bar_window::UisBarWindow;
+pub use btn_copy::UisBtnCopy;
 pub use filedrop::LbsDropZone;
 pub use num::UisNum;
 pub use pnl_splitter::UisPnlSplitter;

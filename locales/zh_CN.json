@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "保存LRC文件",
   "tipHdrSaveLrcAs": "另存为新.lrc文件",
   "tipHdrMeta": "编辑歌曲元数据",
+  "tipHdrCopyLyrics": "复制歌词到剪贴板",
   "btnHdrMeta": "元数据",
   "tipHdrSaveTxt": "导出列表为.txt",
   "lblAppTabUntitled": "未命名",

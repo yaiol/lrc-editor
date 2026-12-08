@@ -7,7 +7,7 @@
 //! and calls its operations; none holds editor state of its own.
 
 use crate::{
-    catalog::{UisNum, UisPnlSplitter, UisPnlToggle},
+    catalog::{UisBtnCopy, UisNum,UisPnlSplitter, UisPnlToggle},
     editor::{Answer, Ed, file_name},
     i18n,
     icons::LdSavePlus,
@@ -25,7 +25,7 @@ use engine::lrc::{format_clock, to_lrc_time};
 // ─── Header ─────────────────────────────────────────────────────────────────────────────────────
 
 /// The header's work buttons: one welded group of file actions (new, open lyrics, open music, save,
-/// save as), then the metadata dialog and the text export.
+/// save as), then the metadata dialog, then a second group: the lyrics to the clipboard and to a text file.
 #[component]
 pub fn HeaderButtons() -> Element {
     let ed = use_context::<Ed>();
@@ -33,6 +33,8 @@ pub fn HeaderButtons() -> Element {
     let t = |key: &str| i18n::t(&code, key);
     let (tip_new, tip_lyrics, tip_music, tip_save, tip_save_as) = (t("tipHdrNew"), t("tipHdrOpenLyrics"), t("tipHdrOpenMusic"), t("tipHdrSaveLrc"), t("tipHdrSaveLrcAs"));
     let (tip_meta, btn_meta, tip_txt) = (t("tipHdrMeta"), t("btnHdrMeta"), t("tipHdrSaveTxt"));
+    let tip_copy = t("tipHdrCopyLyrics");
+    let lyrics = ed.view(|d| d.plain_text());
     let mut show_meta = ed.show_meta;
     rsx! {
         div { class: "uis-barh-grp",
@@ -77,13 +79,16 @@ pub fn HeaderButtons() -> Element {
             }
         }
         button { class: "uis-btn", title: "{tip_meta}", onclick: move |_| show_meta.set(true), "{btn_meta}" }
-        button {
-            class: "uis-btn ico",
-            title: "{tip_txt}",
-            onclick: move |_| {
-                spawn(async move { ed.save_txt().await });
-            },
-            Icon { width: 14, height: 14, icon: LdUpload }
+        div { class: "uis-barh-grp",
+            UisBtnCopy { text: lyrics, title: tip_copy, small: false }
+            button {
+                class: "uis-btn ico",
+                title: "{tip_txt}",
+                onclick: move |_| {
+                    spawn(async move { ed.save_txt().await });
+                },
+                Icon { width: 14, height: 14, icon: LdUpload }
+            }
         }
     }
 }

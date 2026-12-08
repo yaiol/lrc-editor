@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Guardar archivo LRC",
   "tipHdrSaveLrcAs": "Guardar como nuevo archivo .lrc",
   "tipHdrMeta": "Editar metadatos de la canción",
+  "tipHdrCopyLyrics": "Copiar letra al portapapeles",
   "btnHdrMeta": "Metadatos",
   "tipHdrSaveTxt": "Exportar lista como .txt",
   "lblAppTabUntitled": "Sin título",

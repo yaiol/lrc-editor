@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC 파일 저장",
   "tipHdrSaveLrcAs": "새 .lrc 파일로 저장",
   "tipHdrMeta": "곡 메타데이터 편집",
+  "tipHdrCopyLyrics": "클립보드에 가사 복사",
   "btnHdrMeta": "메타데이터",
   "tipHdrSaveTxt": "목록을 .txt로 내보내기",
   "lblAppTabUntitled": "제목 없음",

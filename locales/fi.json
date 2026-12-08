@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Tallenna LRC-tiedosto",
   "tipHdrSaveLrcAs": "Tallenna uutena .lrc-tiedostona",
   "tipHdrMeta": "Muokkaa kappaleen metatietoja",
+  "tipHdrCopyLyrics": "Kopioi sanat leikepöydälle",
   "btnHdrMeta": "Metatiedot",
   "tipHdrSaveTxt": "Vie sanoitusluettelo .txt-tiedostoon",
   "lblAppTabUntitled": "Nimetön",

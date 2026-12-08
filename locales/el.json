@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Αποθήκευση αρχείου LRC",
   "tipHdrSaveLrcAs": "Αποθήκευση ως νέο αρχείο .lrc",
   "tipHdrMeta": "Επεξεργασία μεταδεδομένων τραγουδιού",
+  "tipHdrCopyLyrics": "Αντιγραφή στίχων στο πρόχειρο",
   "btnHdrMeta": "Μεταδεδομένα",
   "tipHdrSaveTxt": "Εξαγωγή λίστας στίχων σε αρχείο .txt",
   "lblAppTabUntitled": "Χωρίς τίτλο",

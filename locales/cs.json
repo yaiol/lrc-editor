@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Uložit soubor LRC",
   "tipHdrSaveLrcAs": "Uložit jako nový soubor .lrc",
   "tipHdrMeta": "Upravit metadata skladby",
+  "tipHdrCopyLyrics": "Kopírovat text do schránky",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "Exportovat seznam textů do souboru .txt",
   "lblAppTabUntitled": "Bez názvu",

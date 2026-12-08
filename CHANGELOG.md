@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.2 — 2026-12-08
+
+- Add a header button that copies the lyrics to the clipboard, without timestamps, beside the text export
+- Installer warns when LRC Editor is open and asks to close it, instead of leaving the old version in place
+
 ## 2.0.1 — 2026-11-22
 
 - Fix text fields in Settings and dialogs: they had no inner spacing and a squared 4px corner, and now match the other apps

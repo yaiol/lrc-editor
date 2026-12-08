@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC dosyasını kaydet",
   "tipHdrSaveLrcAs": "Yeni .lrc dosyası olarak kaydet",
   "tipHdrMeta": "Şarkı meta verilerini düzenle",
+  "tipHdrCopyLyrics": "Şarkı sözlerini panoya kopyala",
   "btnHdrMeta": "Meta Veri",
   "tipHdrSaveTxt": "Şarkı sözü listesini .txt dosyasına aktar",
   "lblAppTabUntitled": "Başlıksız",

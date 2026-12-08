@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Gem LRC-fil",
   "tipHdrSaveLrcAs": "Gem som ny .lrc-fil",
   "tipHdrMeta": "Rediger sangmetadata",
+  "tipHdrCopyLyrics": "Kopier tekst til udklipsholder",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "Eksporter sangtekstliste til .txt-fil",
   "lblAppTabUntitled": "Uden navn",

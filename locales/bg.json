@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Запази LRC файла",
   "tipHdrSaveLrcAs": "Запази като нов .lrc файл",
   "tipHdrMeta": "Редактирай метаданните на песента",
+  "tipHdrCopyLyrics": "Копиране на текста в буфера",
   "btnHdrMeta": "Метаданни",
   "tipHdrSaveTxt": "Експортирай списъка с текст в .txt файл",
   "lblAppTabUntitled": "Без заглавие",

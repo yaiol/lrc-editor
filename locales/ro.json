@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Salvează fișierul LRC",
   "tipHdrSaveLrcAs": "Salvează ca fișier .lrc nou",
   "tipHdrMeta": "Editează metadatele melodiei",
+  "tipHdrCopyLyrics": "Copiază versurile în clipboard",
   "btnHdrMeta": "Metadate",
   "tipHdrSaveTxt": "Exportă lista de versuri în fișier .txt",
   "lblAppTabUntitled": "Fără titlu",

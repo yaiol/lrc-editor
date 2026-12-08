@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Salva file LRC",
   "tipHdrSaveLrcAs": "Salva come nuovo file .lrc",
   "tipHdrMeta": "Modifica metadati del brano",
+  "tipHdrCopyLyrics": "Copia il testo negli appunti",
   "btnHdrMeta": "Metadati",
   "tipHdrSaveTxt": "Esporta lista come .txt",
   "lblAppTabUntitled": "Senza titolo",

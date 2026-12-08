@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC ফাইল সংরক্ষণ করুন",
   "tipHdrSaveLrcAs": "নতুন .lrc ফাইল হিসেবে সংরক্ষণ করুন",
   "tipHdrMeta": "গানের মেটাডেটা সম্পাদনা করুন",
+  "tipHdrCopyLyrics": "ক্লিপবোর্ডে লিরিক কপি করুন",
   "btnHdrMeta": "মেটাডেটা",
   "tipHdrSaveTxt": "গানের কথার তালিকা .txt ফাইলে রপ্তানি করুন",
   "lblAppTabUntitled": "শিরোনামহীন",

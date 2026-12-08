@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Desa el fitxer LRC",
   "tipHdrSaveLrcAs": "Desa com a nou fitxer .lrc",
   "tipHdrMeta": "Editar metadades de la cançó",
+  "tipHdrCopyLyrics": "Copia la lletra al porta-retalls",
   "btnHdrMeta": "Metadades",
   "tipHdrSaveTxt": "Exporta la llista de lletres a un fitxer .txt",
   "lblAppTabUntitled": "Sense títol",

@@ -66,6 +66,11 @@ impl Doc {
         }
     }
 
+    /// The lyrics without their times, one line each: what the text export writes and the copy button copies.
+    pub fn plain_text(&self) -> String {
+        self.lrc.lines.iter().map(|l| l.text.as_str()).collect::<Vec<_>>().join("\n")
+    }
+
     fn is_blank(&self) -> bool {
         !self.unsaved && self.lrc_path.is_none() && self.media_path.is_none() && self.lrc.lines.is_empty()
     }
@@ -711,7 +716,7 @@ impl Ed {
             None => dialog.set_file_name("lyrics.txt"),
         };
         if let Some(file) = dialog.save_file().await {
-            let text = self.peek(|d| d.lrc.lines.iter().map(|l| l.text.as_str()).collect::<Vec<_>>().join("\n"));
+            let text = self.peek(Doc::plain_text);
             if fs::write(file.path(), text).is_err() {
                 self.toast.show(self.t("tstAppSaveError"));
             }

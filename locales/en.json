@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Save LRC file",
   "tipHdrSaveLrcAs": "Save as new .lrc file",
   "tipHdrMeta": "Edit song metadata",
+  "tipHdrCopyLyrics": "Copy lyrics to the clipboard",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "Export lyric list to .txt file",
   "lblAppTabUntitled": "Untitled",

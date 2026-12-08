@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "שמור קובץ LRC",
   "tipHdrSaveLrcAs": "שמור כקובץ .lrc חדש",
   "tipHdrMeta": "ערוך מטא נתונים של שיר",
+  "tipHdrCopyLyrics": "העתק מילים ללוח הגזירים",
   "btnHdrMeta": "מטא נתונים",
   "tipHdrSaveTxt": "ייצא רשימת מילים לקובץ .txt",
   "lblAppTabUntitled": "ללא כותרת",

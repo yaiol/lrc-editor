@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Lưu tệp LRC",
   "tipHdrSaveLrcAs": "Lưu dưới dạng tệp .lrc mới",
   "tipHdrMeta": "Chỉnh sửa siêu dữ liệu bài hát",
+  "tipHdrCopyLyrics": "Sao chép lời bài hát vào khay nhớ tạm",
   "btnHdrMeta": "Siêu dữ liệu",
   "tipHdrSaveTxt": "Xuất danh sách lời bài hát ra tệp .txt",
   "lblAppTabUntitled": "Không có tiêu đề",

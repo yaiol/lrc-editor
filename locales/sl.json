@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Shrani datoteko LRC",
   "tipHdrSaveLrcAs": "Shrani kot novo datoteko .lrc",
   "tipHdrMeta": "Uredi metapodatke pesmi",
+  "tipHdrCopyLyrics": "Kopiraj besedilo v odložišče",
   "btnHdrMeta": "Metapodatki",
   "tipHdrSaveTxt": "Izvozi seznam besedil v datoteko .txt",
   "lblAppTabUntitled": "Brez naslova",

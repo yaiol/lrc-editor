@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Сачувај LRC фајл",
   "tipHdrSaveLrcAs": "Сачувај као нови .lrc фајл",
   "tipHdrMeta": "Уреди метаподатке песме",
+  "tipHdrCopyLyrics": "Копирај текст у оставку",
   "btnHdrMeta": "Метаподаци",
   "tipHdrSaveTxt": "Извези листу са текстом у .txt фајл",
   "lblAppTabUntitled": "Без наслова",

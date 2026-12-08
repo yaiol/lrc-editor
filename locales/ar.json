@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "حفظ ملف LRC",
   "tipHdrSaveLrcAs": "حفظ باسم ملف LRC جديد",
   "tipHdrMeta": "تعديل بيانات الأغنية الوصفية",
+  "tipHdrCopyLyrics": "نسخكلماتالأغنيةإلىالحافظة",
   "btnHdrMeta": "بيانات وصفية",
   "tipHdrSaveTxt": "تصدير قائمة الكلمات إلى ملف .txt",
   "lblAppTabUntitled": "بدون عنوان",

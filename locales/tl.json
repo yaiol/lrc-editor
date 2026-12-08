@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "I-save ang LRC file",
   "tipHdrSaveLrcAs": "I-save bilang bagong .lrc file",
   "tipHdrMeta": "I-edit ang metadata ng kanta",
+  "tipHdrCopyLyrics": "Kopyahin ang lyrics sa clipboard",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "I-export ang listahan ng liriko sa .txt file",
   "lblAppTabUntitled": "Walang pamagat",

@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC-bestand opslaan",
   "tipHdrSaveLrcAs": "Opslaan als nieuw .lrc-bestand",
   "tipHdrMeta": "Songmetadata bewerken",
+  "tipHdrCopyLyrics": "Songtekst naar klembord kopiëren",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "Tekstlijst exporteren naar .txt-bestand",
   "lblAppTabUntitled": "Naamloos",

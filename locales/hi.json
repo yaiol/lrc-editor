@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC फ़ाइल सहेजें",
   "tipHdrSaveLrcAs": "नई .lrc फ़ाइल के रूप में सहेजें",
   "tipHdrMeta": "गाने का मेटाडेटा संपादित करें",
+  "tipHdrCopyLyrics": "क्लिपबोर्ड पर बोल कॉपी करें",
   "btnHdrMeta": "मेटाडेटा",
   "tipHdrSaveTxt": "गीत सूची को .txt फ़ाइल में निर्यात करें",
   "lblAppTabUntitled": "अनाम",

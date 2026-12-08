@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Simpan file LRC",
   "tipHdrSaveLrcAs": "Simpan sebagai file .lrc baru",
   "tipHdrMeta": "Edit metadata lagu",
+  "tipHdrCopyLyrics": "Salin lirik ke papan klip",
   "btnHdrMeta": "Metadata",
   "tipHdrSaveTxt": "Ekspor daftar lirik ke file .txt",
   "lblAppTabUntitled": "Tanpa judul",

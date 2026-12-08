@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "Išsaugoti LRC failą",
   "tipHdrSaveLrcAs": "Išsaugoti kaip naują .lrc failą",
   "tipHdrMeta": "Redaguoti dainos metaduomenis",
+  "tipHdrCopyLyrics": "Kopijuoti dainos tekstą į iškarpinę",
   "btnHdrMeta": "Metaduomenys",
   "tipHdrSaveTxt": "Eksportuoti žodžių sąrašą į .txt failą",
   "lblAppTabUntitled": "Be pavadinimo",

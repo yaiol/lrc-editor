@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC கோப்பை சேமி",
   "tipHdrSaveLrcAs": "புதிய .lrc கோப்பாக சேமி",
   "tipHdrMeta": "பாடலின் மெட்டாத் தரவை திருத்து",
+  "tipHdrCopyLyrics": "கிளிப்வார்டில் வரிகளை நகலெடு",
   "btnHdrMeta": "மெட்டாத் தரவு",
   "tipHdrSaveTxt": "பாடல் வரிகள் பட்டியலை .txt கோப்பாக ஏற்றுமதி செய்",
   "lblAppTabUntitled": "தலைப்பற்றது",

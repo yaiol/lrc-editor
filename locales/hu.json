@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "LRC fájl mentése",
   "tipHdrSaveLrcAs": "Mentés új .lrc fájlként",
   "tipHdrMeta": "Dal metaadatainak szerkesztése",
+  "tipHdrCopyLyrics": "Dalszöveg másolása a vágólapra",
   "btnHdrMeta": "Metaadatok",
   "tipHdrSaveTxt": "Dalszöveglista exportálása .txt fájlba",
   "lblAppTabUntitled": "Névtelen",

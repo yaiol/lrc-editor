@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "บันทึกไฟล์ LRC",
   "tipHdrSaveLrcAs": "บันทึกเป็นไฟล์ .lrc ใหม่",
   "tipHdrMeta": "แก้ไขข้อมูลเมตาของเพลง",
+  "tipHdrCopyLyrics": "คัดลอกเนื้อเพลงไปยังคลิปบอร์ด",
   "btnHdrMeta": "ข้อมูลเมตา",
   "tipHdrSaveTxt": "ส่งออกรายการเนื้อเพลงเป็นไฟล์ .txt",
   "lblAppTabUntitled": "ไม่มีชื่อ",

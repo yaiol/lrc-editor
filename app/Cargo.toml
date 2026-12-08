@@ -1,6 +1,6 @@
 [package]
 name = "lrc-editor"
-version = "2.0.1"
+version = "2.0.2"
 edition = "2024"
 description = "Create synchronized lyrics (LRC) files: load the audio, paste the lyrics, stamp each line with a keypress."
 
@@ -10,6 +10,7 @@ description = "Create synchronized lyrics (LRC) files: load the audio, paste the
 product-name = "LRC Editor"
 
 [dependencies]
+arboard = "3.7.0"
 base64 = "0.23.1"
 dioxus = { version = "0.7.10", features = ["desktop"] }
 dioxus-free-icons = { version = "0.10.0", features = ["lucide"] }

@@ -43,6 +43,7 @@
   "tipHdrSaveLrc": "ذخیره فایل LRC",
   "tipHdrSaveLrcAs": "ذخیره به عنوان فایل .lrc جدید",
   "tipHdrMeta": "ویرایش فراداده آهنگ",
+  "tipHdrCopyLyrics": "کپی کردن متن ترانه به کلیپ‌بورد",
   "btnHdrMeta": "فراداده",
   "tipHdrSaveTxt": "خروجی گرفتن از لیست متن ترانه به فایل .txt",
   "lblAppTabUntitled": "بدون عنوان",
