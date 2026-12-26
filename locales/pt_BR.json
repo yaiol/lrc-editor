@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC por",
   "plhStgMetaArtist": "Nome do artista",
   "plhStgMetaSongwriter": "Letrista / compositor",
-  "plhStgMetaLrcBy": "Criador do LRC"
+  "plhStgMetaLrcBy": "Criador do LRC",
+  "lblStgBackup": "Configurações",
+  "msgStgBackupHint": "Salva suas configurações e listas em um único arquivo, para guardar como backup ou mover para outro computador.",
+  "btnStgBackupExport": "Exportar…",
+  "btnStgBackupImport": "Importar…",
+  "ttlStgBackupAsk": "Importar configurações?",
+  "msgStgBackupAsk": "Suas configurações e listas atuais serão substituídas pelas do arquivo. Uma cópia das atuais será mantida na pasta de dados do aplicativo.",
+  "btnStgBackupCancel": "Cancelar",
+  "btnStgBackupReplace": "Substituir",
+  "msgStgBackupImported": "Configurações importadas.",
+  "msgStgBackupOtherApp": "Este arquivo foi exportado por outro aplicativo.",
+  "msgStgBackupBadFile": "Este arquivo não é uma exportação de configurações válida. Nada foi alterado.",
+  "msgStgBackupFailed": "Não foi possível gravar o arquivo. Nada foi alterado."
 }

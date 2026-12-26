@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "Lời bởi",
   "plhStgMetaArtist": "Tên nghệ sĩ",
   "plhStgMetaSongwriter": "Người viết lời / nhạc sĩ",
-  "plhStgMetaLrcBy": "Người tạo LRC"
+  "plhStgMetaLrcBy": "Người tạo LRC",
+  "lblStgBackup": "Cài đặt",
+  "msgStgBackupHint": "Lưu cài đặt và danh sách của bạn vào một tệp duy nhất, để giữ làm bản sao lưu hoặc chuyển sang máy tính khác.",
+  "btnStgBackupExport": "Xuất…",
+  "btnStgBackupImport": "Nhập…",
+  "ttlStgBackupAsk": "Nhập cài đặt?",
+  "msgStgBackupAsk": "Cài đặt và danh sách hiện tại của bạn sẽ được thay thế bằng dữ liệu trong tệp. Một bản sao của dữ liệu hiện tại sẽ được lưu trong thư mục dữ liệu của ứng dụng.",
+  "btnStgBackupCancel": "Hủy",
+  "btnStgBackupReplace": "Thay thế",
+  "msgStgBackupImported": "Đã nhập cài đặt.",
+  "msgStgBackupOtherApp": "Tệp này đã được xuất bởi một ứng dụng khác.",
+  "msgStgBackupBadFile": "Tệp này không phải là bản xuất cài đặt có thể đọc được. Không có gì thay đổi.",
+  "msgStgBackupFailed": "Không thể ghi tệp. Không có gì thay đổi."
 }

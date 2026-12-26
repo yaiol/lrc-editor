@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC láti ọwọ",
   "plhStgMetaArtist": "Orúkọ akọrin",
   "plhStgMetaSongwriter": "Olùkọ ọ̀rọ̀ / olùdásílẹ̀",
-  "plhStgMetaLrcBy": "Olùdásílẹ̀ LRC"
+  "plhStgMetaLrcBy": "Olùdásílẹ̀ LRC",
+  "lblStgBackup": "Eto",
+  "msgStgBackupHint": "Ṣe afipamọ awọn eto ati awọn atതും rẹ sinu faili kan, lati tọju bi àfikún ipamọ tabi gbe lọ si kọmputa miiran.",
+  "btnStgBackupExport": "Gbejade…",
+  "btnStgBackupImport": "Gbe wọle…",
+  "ttlStgBackupAsk": "Ṣe o fẹ gbe awọn eto wọle?",
+  "msgStgBackupAsk": "Awọn eto ati awọn atҷ awoṣe rẹ lọwọlọwọ yoo rọpo pẹlu awọn ti o wa ninu faili naa. A yoo tọju awọti ti awọn ti isisiyi sinu folda data app naa.",
+  "btnStgBackupCancel": "Fagile",
+  "btnStgBackupReplace": "Rọpo",
+  "msgStgBackupImported": "A ti gbe awọn eto wọle.",
+  "msgStgBackupOtherApp": "Ohun elo miiran lo gbe faili yii jade.",
+  "msgStgBackupBadFile": "Faili yii kii ṣe gbigbe eto jade ti o le ka. A ko yipada nkan kan.",
+  "msgStgBackupFailed": "Ko le kọ faili naa. A ko yipada nkan kan."
 }

@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC von",
   "plhStgMetaArtist": "Künstlername",
   "plhStgMetaSongwriter": "Texter / Komponist",
-  "plhStgMetaLrcBy": "LRC-Ersteller"
+  "plhStgMetaLrcBy": "LRC-Ersteller",
+  "lblStgBackup": "Einstellungen",
+  "msgStgBackupHint": "Speichert Ihre Einstellungen und Listen in einer Datei, um sie als Backup zu behalten oder auf einen anderen Computer zu übertragen.",
+  "btnStgBackupExport": "Exportieren…",
+  "btnStgBackupImport": "Importieren…",
+  "ttlStgBackupAsk": "Einstellungen importieren?",
+  "msgStgBackupAsk": "Deine aktuellen Einstellungen und Listen werden durch die aus der Datei ersetzt. Eine Kopie der aktuellen wird im Datenordner der App gespeichert.",
+  "btnStgBackupCancel": "Abbrechen",
+  "btnStgBackupReplace": "Ersetzen",
+  "msgStgBackupImported": "Einstellungen importiert.",
+  "msgStgBackupOtherApp": "Diese Datei wurde von einer anderen App exportiert.",
+  "msgStgBackupBadFile": "Diese Datei ist kein lesbarer Einstellungsexport. Es wurde nichts geändert.",
+  "msgStgBackupFailed": "Die Datei konnte nicht geschrieben werden. Es wurde nichts geändert."
 }

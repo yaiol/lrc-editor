@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC ni",
   "plhStgMetaArtist": "Pangalan ng artista",
   "plhStgMetaSongwriter": "Manunulat ng liriko / kompositor",
-  "plhStgMetaLrcBy": "Tagalikha ng LRC"
+  "plhStgMetaLrcBy": "Tagalikha ng LRC",
+  "lblStgBackup": "Mga Setting",
+  "msgStgBackupHint": "I-save ang iyong mga setting at listahan sa isang file, para panatilihin bilang backup o ilipat sa ibang computer.",
+  "btnStgBackupExport": "I-export…",
+  "btnStgBackupImport": "I-import…",
+  "ttlStgBackupAsk": "I-import ang mga setting?",
+  "msgStgBackupAsk": "Ang iyong kasalukuyang mga setting at listahan ay papalitan ng mga nasa file. Ang kopya ng mga kasalukuyan ay itatago sa folder ng data ng app.",
+  "btnStgBackupCancel": "Kanselahin",
+  "btnStgBackupReplace": "Palitan",
+  "msgStgBackupImported": "Na-import na ang mga setting.",
+  "msgStgBackupOtherApp": "Ang file na ito ay na-export ng ibang app.",
+  "msgStgBackupBadFile": "Ang file na ito ay hindi nababasang export ng mga setting. Walang binago.",
+  "msgStgBackupFailed": "Hindi ma-isulat ang file. Walang binago."
 }

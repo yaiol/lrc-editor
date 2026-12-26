@@ -80,8 +80,14 @@ pub fn save(settings: &Settings) {
 fn load_from(path: &Path) -> Settings {
     fs::read_to_string(path)
         .ok()
-        .and_then(|text| serde_json::from_str(&text).ok())
+        .and_then(|text| from_text(&text))
         .unwrap_or_default()
+}
+
+/// The settings a settings file holds; `None` when it is not one (an import then changes nothing).
+pub fn from_text(text: &str) -> Option<Settings> {
+    serde_json::from_str::<serde_json::Value>(text).ok().filter(serde_json::Value::is_object)?;
+    serde_json::from_str(text).ok()
 }
 
 fn save_to(path: &Path, settings: &Settings) {

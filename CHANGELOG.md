@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.3 — 2026-12-26
+
+- Settings > General exports your settings to a file and imports them back
+- The settings pages and editing fields are spaced without separator lines, and explanatory text uses the full width
+- The footer keeps one height, with or without a message
+
 ## 2.0.2 — 2026-12-08
 
 - Add a header button that copies the lyrics to the clipboard, without timestamps, beside the text export

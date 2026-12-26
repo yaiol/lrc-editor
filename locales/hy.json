@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC-ը ստեղծել է",
   "plhStgMetaArtist": "Կատարողի անուն",
   "plhStgMetaSongwriter": "Բառերի հեղինակ / կոմպոզիտոր",
-  "plhStgMetaLrcBy": "LRC-ի ստեղծող"
+  "plhStgMetaLrcBy": "LRC-ի ստեղծող",
+  "lblStgBackup": "Կարգավորումներ",
+  "msgStgBackupHint": "Պահպանում է ձեր կարգավորումներն ու ցուցակները մեկ ֆայլում՝ որպես պահուստային պատճեն պահելու կամ այլ համակարգիչ տեղափոխելու համար:",
+  "btnStgBackupExport": "Արտահանել…",
+  "btnStgBackupImport": "Ներմուծել…",
+  "ttlStgBackupAsk": "Ներմուծե՞լ կարգավորումները:",
+  "msgStgBackupAsk": "Ձեր ընթացիկ կարգավորումներն ու ցանկերը կփոխարինվեն ֆայլի պարունակությամբ: Ընթացիկների պատճենը պահվում է հավելվածի տվյալների պանակում:",
+  "btnStgBackupCancel": "Չեղարկել",
+  "btnStgBackupReplace": "Փոխարինել",
+  "msgStgBackupImported": "Կարգավորումները ներմուծված են:",
+  "msgStgBackupOtherApp": "Այս ֆայլն արտահանվել է այլ հավելվածի կողմից:",
+  "msgStgBackupBadFile": "Այս ֆայլը կարգավորումների ընթեռնելի արտահանում չէ: Ոչինչ չի փոխվել:",
+  "msgStgBackupFailed": "Հնարավոր չեղավ գրել ֆայլը: Ոչինչ չի փոխվել:"
 }

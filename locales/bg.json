@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "LRC от",
   "plhStgMetaArtist": "Име на изпълнителя",
   "plhStgMetaSongwriter": "Текстописец / автор",
-  "plhStgMetaLrcBy": "Създател на LRC"
+  "plhStgMetaLrcBy": "Създател на LRC",
+  "lblStgBackup": "Настройки",
+  "msgStgBackupHint": "Запазва вашите настройки и списъци в един файл за архивиране или прехвърляне на друг компютър.",
+  "btnStgBackupExport": "Експортиране…",
+  "btnStgBackupImport": "Импортиране…",
+  "ttlStgBackupAsk": "Импортиране на настройките?",
+  "msgStgBackupAsk": "Текущите ви настройки и списъци ще бъдат заменени с тези от файла. Копие от текущите е запазено в папката с данни на приложението.",
+  "btnStgBackupCancel": "Отказ",
+  "btnStgBackupReplace": "Замяна",
+  "msgStgBackupImported": "Настройките са импортирани.",
+  "msgStgBackupOtherApp": "Този файл е експортиран от друго приложение.",
+  "msgStgBackupBadFile": "Този файл не е валиден експорт на настройки. Нищо не е променено.",
+  "msgStgBackupFailed": "Файлът не можа да бъде записан. Нищо не е променено."
 }

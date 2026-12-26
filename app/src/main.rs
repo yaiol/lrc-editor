@@ -5,6 +5,7 @@
 //   translate, sort and audit every language with the i18n scripts. Never paste translations by hand.
 
 mod audio;
+mod backup;
 mod catalog;
 mod editor;
 mod i18n;
@@ -313,7 +314,6 @@ fn App() -> Element {
     let tip_help = t("tipHdrHelp");
     let tip_settings = t("tipHdrSettings");
     let (tip_minimize, tip_maximize, tip_restore, tip_close) = (t("tipWinMinimize"), t("tipWinMaximize"), t("tipWinRestore"), t("tipWinClose"));
-    let lbl_news = t("lblStgGeneralNews");
     let tab_time = t("tabStgTime");
     let tab_meta = t("tabStgMeta");
     let drop_label = t("empAppDropFile");
@@ -425,21 +425,13 @@ fn App() -> Element {
                                 views::SettingsMeta {}
                             }),
                         ],
-                        general_extra: Some(rsx! {
-                            div { class: "uis-fld-labelled divider",
-                                label { class: "uis-chk-lbl",
-                                    input {
-                                        r#type: "checkbox",
-                                        class: "uis-chk-box",
-                                        checked: news_on(),
-                                        onchange: move |e| {
-                                            news::set_enabled(e.checked());
-                                            news_on.set(e.checked());
-                                        },
-                                    }
-                                    "{lbl_news}"
-                                }
-                            }
+                        news: Some(news_on()),
+                        on_set_news: move |on| {
+                            news::set_enabled(on);
+                            news_on.set(on);
+                        },
+                        backup: Some(rsx! {
+                            backup::BackupSetting {}
                         }),
                     }
                 }

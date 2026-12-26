@@ -101,5 +101,17 @@
   "lblStgMetaLrcBy": "Text av",
   "plhStgMetaArtist": "Artistnamn",
   "plhStgMetaSongwriter": "Textförfattare / låtskrivare",
-  "plhStgMetaLrcBy": "LRC-skapare"
+  "plhStgMetaLrcBy": "LRC-skapare",
+  "lblStgBackup": "Inställningar",
+  "msgStgBackupHint": "Sparar dina inställningar och listor i en enda fil, för att behålla som säkerhetskopia eller flytta till en annan dator.",
+  "btnStgBackupExport": "Exportera…",
+  "btnStgBackupImport": "Importera…",
+  "ttlStgBackupAsk": "Importera inställningar?",
+  "msgStgBackupAsk": "Dina aktuella inställningar och listor ersätts av de i filen. En kopia av de nuvarande sparas i appens datamapp.",
+  "btnStgBackupCancel": "Avbryt",
+  "btnStgBackupReplace": "Ersätt",
+  "msgStgBackupImported": "Inställningar importerade.",
+  "msgStgBackupOtherApp": "Den här filen exporterades av en annan app.",
+  "msgStgBackupBadFile": "Den här filen är inte en läsbar inställningsexport. Ingenting ändrades.",
+  "msgStgBackupFailed": "Det gick inte att skriva filen. Ingenting ändrades."
 }

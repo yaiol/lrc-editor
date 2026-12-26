@@ -760,7 +760,7 @@ pub fn SettingsTime() -> Element {
                 span { class: "uis-hnt", "ms" }
             }
         }
-        div { class: "uis-fld-labelled divider",
+        div { class: "uis-fld-labelled spaced",
             label { class: "uis-fld-labelled-label", "{lbl_reaction}" }
             div { style: "display: flex; align-items: center; gap: 8px;",
                 UisNum {
@@ -777,7 +777,7 @@ pub fn SettingsTime() -> Element {
                 span { class: "uis-hnt", "ms" }
             }
         }
-        div { class: "uis-fld-labelled divider",
+        div { class: "uis-fld-labelled spaced",
             label { class: "uis-fld-labelled-label", "{lbl_verification}" }
             div { style: "display: flex; align-items: center; gap: 8px;",
                 UisNum {
@@ -794,7 +794,7 @@ pub fn SettingsTime() -> Element {
                 span { class: "uis-hnt", "ms" }
             }
         }
-        div { class: "uis-fld-labelled divider",
+        div { class: "uis-fld-labelled spaced",
             label { class: "uis-fld-labelled-label", "{lbl_seek}" }
             div { style: "display: flex; align-items: center; gap: 8px;",
                 UisNum {
